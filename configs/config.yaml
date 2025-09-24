@@ -1,0 +1,3 @@
+server_address: ":8000"
+log_level: "info"
+database_url: "postgres://app:app@db:5432/subscriptions?sslmode=disable"
